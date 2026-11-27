@@ -1,0 +1,10 @@
+Beágyazott betűtípusok / Embedded fonts
+
+Figtree
+Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree)
+
+Newsreader (subset: Latin and Latin Extended-A, regular weight, optical sizes 16-30)
+Copyright 2020 The Newsreader Project Authors (https://github.com/productiontype/Newsreader)
+
+Both fonts are licensed under the SIL Open Font License, Version 1.1.
+The license is available with a FAQ at: https://openfontlicense.org
